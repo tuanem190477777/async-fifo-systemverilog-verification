@@ -39,15 +39,15 @@ This project implements and verifies an 8-bit asynchronous FIFO with independent
 
 | File | Description |
 |---|---|
-| `design.sv` | Asynchronous FIFO RTL |
-| `testbench.sv` | Self-checking SystemVerilog testbench |
+| `fifodesign.sv` | Asynchronous FIFO RTL |
+| `tbfifo.sv` | Self-checking SystemVerilog testbench |
 
 ## Run on EDA Playground
 
 1. Select `SystemVerilog/Verilog`.
 2. Select `Cadence Xcelium`.
-3. Paste `design.sv` into the Design pane.
-4. Paste `testbench.sv` into the Testbench pane.
+3. Paste `fifodesign.sv` into the Design pane.
+4. Paste `tbfifo.sv` into the Testbench pane.
 5. Add `-access +rwc -coverage all` to Compile Options.
 6. Enable `Open EPWave after run`.
 7. Click `Run`.
